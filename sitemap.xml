@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="http://pre.render/sitemap_style.xsl" ?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>http://pre.render</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/goals-and-expectations</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/faq</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/policies</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/skills-check</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/guide-to-flourishing</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/schedule</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/oh</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/hw-instructions</loc>
+  </url>
+</urlset>
