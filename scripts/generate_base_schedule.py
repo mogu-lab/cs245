@@ -4,6 +4,8 @@ import datetime
 CLASS_DAYS = ['Monday', 'Wednesday', 'Thursday']
 DISPLAY_DAYS = CLASS_DAYS
 
+# Fall
+'''
 SPECIAL_DATES = [
     (datetime.datetime(2026, 9, 7), 'Labor Day: no classes.'),    
     (datetime.datetime(2026, 10, 12), 'Indigenous Peoples\' Day: no classes.'),
@@ -16,8 +18,25 @@ SPECIAL_DATES = [
     (datetime.datetime(2026, 12, 14), 'Final Exam Period Begins.'),    
 ]
 
-
 READING_PERIOD_START = datetime.datetime(2026, 12, 10)
+'''
+
+# Spring
+# Spring 2027 (Classes: Jan 25 - May 5)
+SPECIAL_DATES = [
+    (datetime.datetime(2027, 2, 15), 'Presidents\' Day: no classes. Monday schedule on Tuesday.'),
+    (datetime.datetime(2027, 3, 22), 'Spring Break: no classes.'),
+    (datetime.datetime(2027, 3, 23), 'Spring Break: no classes.'),
+    (datetime.datetime(2027, 3, 24), 'Spring Break: no classes.'),
+    (datetime.datetime(2027, 3, 25), 'Spring Break: no classes.'),
+    (datetime.datetime(2027, 3, 26), 'Spring Break: no classes.'),
+    (datetime.datetime(2027, 4, 14), 'Ruhlman Conference: no classes.'),
+    (datetime.datetime(2027, 4, 19), 'Patriots\' Day: no classes.'),
+    (datetime.datetime(2027, 5, 6), 'Reading Period Begins.'),
+    (datetime.datetime(2027, 5, 10), 'Final Exam Period Begins.'),
+]
+
+READING_PERIOD_START = datetime.datetime(2027, 5, 6)
 
 
 def is_date_special(current):
@@ -29,8 +48,8 @@ def is_date_special(current):
 
 
 def generate_yml_calendar():
-    course_start = datetime.datetime(2026, 8, 31)
-    course_end = datetime.datetime(2026, 12, 17)
+    course_start = datetime.datetime(2027, 1, 25)
+    course_end = datetime.datetime(2027, 5, 13)
 
     start = course_start - datetime.timedelta(days=course_start.weekday())
     end = course_end + datetime.timedelta(days=6 - course_end.weekday())
