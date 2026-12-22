@@ -25,9 +25,9 @@
 
 
 **Collaboration.** We would like students to be able to work together and learn from each other. As such, we designed the course to include substantial collaborative work. Please follow the guidelines below to ensure everyone has the opportunity to learn. In the homework, we labeled problems as "collaborative" or "individual."
-* On problems labeled as "collaborative," we expect discussions with your peers will enrich your learning experience. Please use these opportunities to highlight points of disagreement and discuss them (you need not write the same answers!). For such problems that involve math and coding, you can whiteboard the math together, and you can pair-program together. However, we expect you and your collaborator *contribute equally*---that is, you cannot just copy your peer's answers. Finally, everyone must write up the solutions individually. 
+* On problems labeled as "collaborative," we expect discussions with your peers will enrich your learning experience. Please use these opportunities to highlight points of disagreement and discuss them (you need not write the same answers!). For such problems that involve math and coding, you can whiteboard the math together, and you can pair-program together. However, we expect you and your collaborator to *contribute equally*---that is, you cannot just copy your peer's answers. Finally, everyone must write up the solutions individually. 
 * On problems labeled as "individual," we expect you to do the work **on your own**---you may not discuss the problems with your peers.
-* Lastly, on all problems you collaborated with a peer, be sure to **acknowledge them** (i.e. write who you worked with).
+* Lastly, on all problems where you collaborated with a peer, be sure to **acknowledge them** (i.e. write who you worked with).
 
 In addition to the technical parts of the homework, *you will also be graded on your ability to work with peers*; in every assignment, we will ask you questions about your teamwork practices. 
 
@@ -41,7 +41,7 @@ In the meantime, we ask you to follow the guidelines below:
 
   > Note, however, that for these use cases, you **may not paste in course material and homework.** This is because the course materials were created by the instructor and are a violation of their copyright.
 
-* To make sure the use of Generative AI does not compromise your learning experience, you are **not allowed** use it to:
+* To make sure the use of Generative AI does not compromise your learning experience, you are **not allowed** to use it to:
   * Generate code of any kind.
   * Solve problems on your homework.
   * Summarize assigned readings.
@@ -59,7 +59,7 @@ In the meantime, we ask you to follow the guidelines below:
 **Course Components.** Course grades are computed by weighing course components as follows:
 * Homework: $40\%$.
   * Homework assignments are long, but you will be given time to work on them **in class, with your peers.**
-  * Each homework grade is computed as the *minimum* of the grades earned on the methodological component and your ethics component. That is, if you scored 95% on your methodological component and 97% on your ethics component, your homework grade will be 95%. The purpose of this grading scheme is to ensure all students prioritize *both* the methodology *and* the ethics.*
+  * Each homework grade is computed as the *minimum* of the grades earned on the methodological component and your ethics component. That is, if you scored 95% on your methodological component and 97% on your ethics component, your homework grade will be 95%. The purpose of this grading scheme is to ensure all students prioritize *both* the methodology *and* the ethics.
 * Exams: $30\%$.
   * Midterm I: $5\%$.
   * Midterm II: $10\%$.
@@ -76,7 +76,7 @@ In the meantime, we ask you to follow the guidelines below:
   * Coming to class *on time*
   * Not using phones in class (and keeping phones on "Do Not Disturb" mode)
   * Using laptops *only* for note-taking / necessary in-class exercises
-  * Respectful engagement with the peers, TAs, and course instructors
+  * Respectful engagement with peers, TAs, and course instructors
 
 
 
@@ -108,7 +108,7 @@ Recall that the minimum grade to earn credit under credit/no credit grading is C
 
 ## Email Policy
 
-**Homework Help Via Email.** In general, answering homework questions over email is challenging---it require much more time and effort than answering the same question during office hours. As such, please ask the course staff homework questions during office hours. Of course, if there are extenuating circumstances (e.g. family emergency causing you to leave campus, sickness, etc.), you can email us with your homework questions. 
+**Homework Help Via Email.** In general, answering homework questions over email is challenging---it requires much more time and effort than answering the same question during office hours. As such, please ask the course staff homework questions during office hours. Of course, if there are extenuating circumstances (e.g. family emergency causing you to leave campus, sickness, etc.), you can email us with your homework questions. 
 
 **Generative AI.** It's easy for us to know when you've used Generative AI to write emails to us. We would much rather hear your own, authentic voice, so we ask that you please **don't** use these tools.
 
@@ -129,7 +129,7 @@ All members of this course's community---students and course staff---are expecte
 
 **Disability Services.** Every student has a right to full access in this course. If you need any accommodations, please contact Wellesley’s Disability Services. You should request accommodations **as early as possible**, since some situations can require significant time for accommodation design. If you need immediate accommodations, please arrange an appointment with the course instructor as soon as possible. 
 
-**Unsure about your need for accomodations?** If you are unsure but suspect you may have an undocumented need for accommodations, you are encouraged to contact Disability Services. They can provide assistance including screening and referral for assessments. Disability Services can be reached at `disabilityservices@wellesley.edu`, at `781-283-2434`, or by [scheduling an appointment online](https://www.wellesley.edu/disability).
+**Unsure about your need for accommodations?** If you are unsure but suspect you may have an undocumented need for accommodations, you are encouraged to contact Disability Services. They can provide assistance including screening and referral for assessments. Disability Services can be reached at `disabilityservices@wellesley.edu`, at `781-283-2434`, or by [scheduling an appointment online](https://www.wellesley.edu/disability).
 
 
 

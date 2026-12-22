@@ -466,6 +466,26 @@ article.content > ul:has(> li > span > a.hover-link:only-child) {
 }
 
 
+/* The theme moves "Acknowledgements" sections to the end of the page, with a small title
+   beside the text; make them look like any other section */
+article.content .myst-backmatter {
+    display: block;
+}
+
+article.content .myst-backmatter-title {
+    width: auto;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    line-height: 1.15;
+    font-weight: 500;
+}
+
+article.content :is(.myst-backmatter-title, .myst-backmatter-content) {
+    opacity: 1;
+}
+
+
 /* Phones: hidden heading links and screen-reader math stick out a little; without this
    the whole page scrolls sideways. Wide equations still scroll in their own box. */
 @media (max-width: 767px) {
