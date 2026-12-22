@@ -3,7 +3,6 @@ Written by Kailyn '28
 
 
 ```{contents}
-:local:
 ```
 
 ## Welcome!
@@ -37,7 +36,7 @@ Thanks for opening this guide! I put lots of thought into it, so hopefully you f
 
 ## Before the Semester Starts
 
-You do not need to know machine learning coming in --- that's the whole point of the class. But a little refreshing on the Python and math fundamentals expected for the course can save you time later. I highly recommend looking over the materials Yaniv has posted [here](https://mogu-lab.github.io/cs245/skills-check.html) --- there are a lot of helpful tutorials linked, and it's worth returning to if something feels shaky. (Also, this may or may not be an assignment anyway?)
+You do not need to know machine learning coming in --- that's the whole point of the class. But a little refreshing on the Python and math fundamentals expected for the course can save you time later. I highly recommend looking over the materials Yaniv has posted [here](skills-check.md) --- there are a lot of helpful tutorials linked, and it's worth returning to if something feels shaky. (Also, this may or may not be an assignment anyway?)
 
 ```{admonition} TA Tip
 :class: tip
@@ -175,7 +174,7 @@ You should come visit us, we're super fun! You don't need to be completely stuck
 
 ```{admonition} TA Tip
 :class: tip
-Add the Office Hours Google Calendar <https://mogu-lab.github.io/cs245/oh.html> to your personal calendar right now!
+Add the Office Hours Google Calendar <https://mogu-lab.github.io/cs245/oh/> to your personal calendar right now!
 ```
 
 Office hours are more useful the more specific your question is. Mentioning what you've already tried and why it didn't work can save a lot of time (I know y'all are busy). I also recommend saying what you expected to happen and how what you're seeing is different.
