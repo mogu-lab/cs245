@@ -154,7 +154,7 @@ Don't submit your homework immediately after finishing. Instead, come back to it
 
 Debugging probabilistic code is different, because your code can run without crashing... and still be wrong. A few sanity checks that catch a surprising number of bugs:
 
-- **Check shapes.** Print `.shape**` constantly. A huge fraction of bugs here are secretly shape mismatches that numpy silently broadcasts into something that runs but means the wrong thing. Yaniv will show you how to `chex.assert` -- it's a pain but it's worth it, and it forces you to know what shape things *should* be in the first place, which is a great step in the direction of knowing-what-you're-doing.
+- **Check shapes.** Print `.shape` constantly. A huge fraction of bugs here are secretly shape mismatches that numpy silently broadcasts into something that runs but means the wrong thing. Yaniv will show you how to `chex.assert` -- it's a pain but it's worth it, and it forces you to know what shape things *should* be in the first place, which is a great step in the direction of knowing-what-you're-doing.
 
 <img alt="Meme: Nuomi glare" style="display: inline;" height=200px align=center src="/_static/guide_to_flourishing/4.png" />
 

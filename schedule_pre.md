@@ -1,6 +1,6 @@
 # Schedule 
 
 ```{note}
-We may adapt the course schedule to accomodate your learning!
+We may adapt the course schedule to accommodate your learning!
 ```
 

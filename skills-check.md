@@ -22,8 +22,8 @@ We will be using [DeepNote](https://deepnote.com/) for all assignments in the co
 * Making an account on the [DeepNote](https://deepnote.com/) website using your *Wellesley email* and exploring.
 * Watching/reading some online tutorials, like [this one](https://www.youtube.com/watch?v=EW4lKlUnLGU).
 * Finally try making cells that run code and ones for writing text and math. Follow [this guide](https://gtribello.github.io/mathNET/assets/notebook-writing.html) for formatting text and for writing mathematical notation---we will use this heavily in the course!
-  * **Markdown** is language used for formatting is called "markdown." You can find a markdown cheatsheet [here](https://www.markdownguide.org/cheat-sheet/).
-  * **Latex** (pronounced "la-tek") is the language used for typesetting mathematical notation. If you ever forget what's the syntax for a certain math symbol there are two ways for you to figure it quickly (aside from googling): (a) You can draw it in [this tool](https://detexify.kirelabs.org/classify.html) and it will tell you, or (b) you can right-click on any math on this website and select option "Show Math As"/"Copy to Clipboard", and then "TeX Command" to get the corresponding syntax. 
+  * **Markdown** is the language used for formatting text. You can find a markdown cheatsheet [here](https://www.markdownguide.org/cheat-sheet/).
+  * **Latex** (pronounced "la-tek") is the language used for typesetting mathematical notation. If you ever forget the syntax for a certain math symbol, there's a quick way to figure it out (aside from googling): you can draw it in [this tool](https://detexify.kirelabs.org/classify.html) and it will tell you. 
 
 
 
