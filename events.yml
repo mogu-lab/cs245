@@ -1,6 +1,6 @@
 events:
-  - month: "August"
-    day: "31"
+  - month: "January"
+    day: "25"
     day-of-week: "Monday"
     topic: "What is Probabilistic ML? [[slides](https://docs.google.com/presentation/d/12dm5N-1UiB73Lqk_4QSHTHnWnPDcytIhmCwq-F7Bxuo/edit?usp=sharing)]"
     due:
@@ -11,314 +11,382 @@ events:
       * [Join the course on Gradescope](/cs245/hw-instructions)
       * Answer the syllabus survey on Gradescope by **5pm the day before**---it's **graded**.
 
-  - month: "September"
-    day: "02"
+  - month: "January"
+    day: "27"
     day-of-week: "Wednesday"
     topic: "Introduction to Vectorization + Data Visualization [[slides](https://docs.google.com/presentation/d/1CiJPbM1_ECtQjgLQtR5o3Cy16kTCnH0rNyvSM20RaYA/edit?usp=sharing)]"
     due:
     released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
-  - month: "September"
-    day: "03"
+  - month: "January"
+    day: "28"
     day-of-week: "Thursday"
     topic: "Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1-sFZ53bSaIw8MeasMErfK2boRRJ5ymYtqCqNYp1BXn0/edit?usp=sharing)]"
     due: "HW1 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSdVwrRbRx0g38dB9kpVZavt6GK2P0-OTrGci0Vr3L8sYeR-0Q/viewform?usp=dialog) by 10pm"
     released: "HW2"
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
-  - month: "September"
-    day: "07"
+  - month: "February"
+    day: "01"
     day-of-week: "Monday"
-    special: "Labor Day: no classes."
-    topic:
+    topic: "Conditional Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1VBx1e5JuMcvcQaoDYUlRUdZk3mzFjAwAiRMigB823v4/edit?usp=sharing)]"
+    due:
+    released:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+
+  - month: "February"
+    day: "03"
+    day-of-week: "Wednesday"
+    topic: "Lab"
     due:
     released:
     pre-class:
 
-  - month: "September"
-    day: "09"
-    day-of-week: "Wednesday"
-    topic: "Conditional Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1VBx1e5JuMcvcQaoDYUlRUdZk3mzFjAwAiRMigB823v4/edit?usp=sharing)]"
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
-
-  - month: "September"
-    day: "10"
+  - month: "February"
+    day: "04"
     day-of-week: "Thursday"
-    topic: "Lab"    
+    topic: "Lab"
     due: "HW2 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSeBcJnF8cFbCH1NW3D2ZexahrK_ofuas416Vy6PI1Qnr1siHQ/viewform?usp=dialog) by 10pm"
     released: "HW3"
+    pre-class:
 
-  - month: "September"
-    day: "14"
+  - month: "February"
+    day: "08"
     day-of-week: "Monday"
     topic: "Joint Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1RI11DaA9UwM0EOBiEURUoI2W-9Gd5RUwhJAIi4eolNs/edit?usp=sharing)]"
+    due:
+    released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
-    
-  - month: "September"
-    day: "16"
+
+  - month: "February"
+    day: "10"
     day-of-week: "Wednesday"
     topic: "Lab"
-    
-  - month: "September"
-    day: "17"
+    due:
+    released:
+    pre-class:
+
+  - month: "February"
+    day: "11"
     day-of-week: "Thursday"
     topic: "Lab"
-    due: "HW3 (A+B) by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfIRI-lyBsB765rCQ8xnKgIb-adD3K7oWkuyIUS9mAIaLFa3w/viewform?usp=publish-editor) by 10pm"    
+    due: "HW3 (A+B) by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfIRI-lyBsB765rCQ8xnKgIb-adD3K7oWkuyIUS9mAIaLFa3w/viewform?usp=publish-editor) by 10pm"
     released: "HW4"
+    pre-class:
 
-  - month: "September"
-    day: "21"
+  - month: "February"
+    day: "15"
     day-of-week: "Monday"
-    topic: "Midterm Review"
+    special: "Presidents' Day: no classes. Monday schedule meets on Tuesday, Feb 16."
+    topic: "Midterm Review (meets Tuesday, Feb 16)"
+    due:
+    released:
     pre-class: |
+      * **Note: Class meets on Tuesday, Feb 16 (Monday schedule).**
       * Attempt all of the practice questions.
       * Bring specific questions!
-    
-  - month: "September"
-    day: "23"
+
+  - month: "February"
+    day: "17"
     day-of-week: "Wednesday"
     topic: "Special Topics"
+    due:
+    released:
+    pre-class:
 
-  - month: "September"
-    day: "24"
+  - month: "February"
+    day: "18"
     day-of-week: "Thursday"
+    topic:
     exam: "Midterm I (everything before MLE)"
-    pre-class: | 
+    due:
+    released:
+    pre-class: |
       * Review [this list of topics](https://docs.google.com/document/d/10mfycPAzPpOduzX_nthVSfCyOKAw8ytgq9XNDSG7p3M/edit?usp=sharing)
       * Answer [these practice questions](https://drive.google.com/file/d/1EvvBGzU_RNq7kiguiOE4OU8kkdBZ-4s3/view?usp=share_link)
       * Compare your answer with [these solutions](https://drive.google.com/file/d/19RsY3hI-BoSDxxH6TZ92asaLJH0wMs4C/view?usp=share_link)
-    
-  - month: "September"
-    day: "28"
+
+  - month: "February"
+    day: "22"
     day-of-week: "Monday"
     topic: "Maximum Likelihood: Theory [[slides](https://docs.google.com/presentation/d/1U71N7OYHlLjQeC4VSMciu1mPOUgOysi4kcXc3UPvDjk/edit?usp=sharing)]"
+    due:
+    released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
-        
-  - month: "September"
-    day: "30"
+
+  - month: "February"
+    day: "24"
     day-of-week: "Wednesday"
     topic: "Lab"
-        
-  - month: "October"
-    day: "01"
+    due:
+    released:
+    pre-class:
+
+  - month: "February"
+    day: "25"
     day-of-week: "Thursday"
     topic: "The Ethics of Data [[slides](https://docs.google.com/presentation/d/1z0btRmPqJo_LcLET1Q3F8yuas1U7E3hldJE8TYC6MbY/edit?usp=sharing)]"
+    due: "HW4 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSchGpCvR9mMz1Atm9N9PYkPdnCdTAW7feHPNupcjPvpK0tkgA/viewform?usp=publish-editor) by 10pm"
+    released: "HW5"
     pre-class: |
       * Read the "Community Guidelines for Ethics Discussions," under "Goals and Expectations."
       * Complete **all readings** listed in the corresponding chapter.
-      * Answer the corresponding questions to prepare for class discussions.    
-    due: "HW4 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSchGpCvR9mMz1Atm9N9PYkPdnCdTAW7feHPNupcjPvpK0tkgA/viewform?usp=publish-editor) by 10pm"
-    released: "HW5"
-    
-  - month: "October"
-    day: "05"
+      * Answer the corresponding questions to prepare for class discussions.
+
+  - month: "March"
+    day: "01"
     day-of-week: "Monday"
     topic: "Maximum Likelihood: Code [[slides](https://docs.google.com/presentation/d/1_YuhMoViySureG068w36mS3DeIQisadTlxRUKHdONN0/edit?usp=sharing)]"
+    due:
+    released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
-  - month: "October"
-    day: "07"
+  - month: "March"
+    day: "03"
     day-of-week: "Wednesday"
     topic: "Lab"
-    
-  - month: "October"
-    day: "08"
+    due:
+    released:
+    pre-class:
+
+  - month: "March"
+    day: "04"
     day-of-week: "Thursday"
     topic: "The Ethics of Learning from Data [[slides](https://docs.google.com/presentation/d/1YgdwT-NXqsn0kbK8Gvc8Lsp33QeqVeLYVxzruwdmsIU/edit?usp=share_link)]"
+    due: "HW5 (A+B) by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfFL7YFkXj9EkDAZcklxl0RDRmkO_Mn1E_lnjhD6AgmtziXUw/viewform?usp=dialog) by 10pm"
     released: "HW6"
     pre-class: |
       * Complete **all readings** listed in the corresponding chapter.
       * Answer the corresponding questions to prepare for class discussions.
-    due: "HW5 (A+B) by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfFL7YFkXj9EkDAZcklxl0RDRmkO_Mn1E_lnjhD6AgmtziXUw/viewform?usp=dialog) by 10pm"
 
-  - month: "October"
-    day: "12"
+  - month: "March"
+    day: "08"
     day-of-week: "Monday"
-    special: "Indigenous Peoples' Day: no classes."
+    topic: "Lab"
     due:
     released:
     pre-class:
 
-  - month: "October"
-    day: "14"
+  - month: "March"
+    day: "10"
     day-of-week: "Wednesday"
     topic: "Midterm Review"
+    due:
+    released:
     pre-class: |
       * Attempt all of the practice questions.
       * Bring specific questions!
 
-  - month: "October"
-    day: "15"
+  - month: "March"
+    day: "11"
     day-of-week: "Thursday"
+    topic:
     exam: "Midterm II (everything up to and including MLE)"
-    pre-class: | 
+    due:
+    released:
+    pre-class: |
       * Review [this list of topics](https://docs.google.com/document/d/1eQa9T4zvyFXoDM0lRdbbhdl7mBOjIRMG3ke8OQVc-4A/edit?usp=sharing)
       * Answer [these practice questions](https://drive.google.com/file/d/1WrHfzwdvcry_RTPTamatI7pxRZRzID_h/view?usp=share_link)
       * Compare your answer with [these solutions](https://drive.google.com/file/d/1Sy8-iwzOH5CrqusphJpWXmkJszOU5pD0/view?usp=share_link)
 
-  - month: "October"
-    day: "19"
+  - month: "March"
+    day: "15"
     day-of-week: "Monday"
     topic: "Optimization [[slides](https://docs.google.com/presentation/d/1kP46TPrzoM2itKM5hNKE18Kfl7P6eOsmltHCP2kA1qE/edit?usp=share_link)]"
-    released: 
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
-    
-  - month: "October"
-    day: "21"
-    day-of-week: "Wednesday"
-    topic: "Probability (Continuous) [[slides](https://docs.google.com/presentation/d/1TjmwQhPNnqNWbjYMrYTZe1cNokm8D0IEt8hUsKLTSXg/edit?usp=share_link)]"
+    due:
+    released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
-  - month: "October"
+  - month: "March"
+    day: "17"
+    day-of-week: "Wednesday"
+    topic: "Probability (Continuous) [[slides](https://docs.google.com/presentation/d/1TjmwQhPNnqNWbjYMrYTZe1cNokm8D0IEt8hUsKLTSXg/edit?usp=share_link)]"
+    due:
+    released:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+
+  - month: "March"
+    day: "18"
+    day-of-week: "Thursday"
+    topic: "Lab"
+    due: "HW6 (A+B) by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLScnmCIxqM922hz3vmB4k8Pbwk_k3XmisCNDFSk9_h5K-wJtEA/viewform?usp=publish-editor) by 10pm"
+    released: "HW7"
+    pre-class:
+
+  - month: "March"
+    day: "22"
+    day-of-week: "Monday"
+    special: "Spring Break: no classes."
+    topic:
+    due:
+    released:
+    pre-class:
+
+  - month: "March"
+    day: "24"
+    day-of-week: "Wednesday"
+    special: "Spring Break: no classes."
+    topic:
+    due:
+    released:
+    pre-class:
+
+  - month: "March"
+    day: "25"
+    day-of-week: "Thursday"
+    special: "Spring Break: no classes."
+    topic:
+    due:
+    released:
+    pre-class:
+
+  - month: "March"
+    day: "29"
+    day-of-week: "Monday"
+    topic: "Regression [[slides](https://docs.google.com/presentation/d/1SWmIccvKGUJq5B-ZtT7LcNvg-4fU7zgp6PUhTAr27gg/edit?usp=share_link)]"
+    due:
+    released:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+
+  - month: "March"
+    day: "31"
+    day-of-week: "Wednesday"
+    topic: "Lab"
+    due:
+    released:
+    pre-class:
+
+  - month: "April"
+    day: "01"
+    day-of-week: "Thursday"
+    topic: "Lab"
+    due: "HW7 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSdAjWxYms_BbFVpcSZWudatyTjLWYhPIK1cuaGb7dgzByPMkw/viewform?usp=publish-editor) by 10pm"
+    released: "HW8"
+    pre-class:
+
+  - month: "April"
+    day: "05"
+    day-of-week: "Monday"
+    topic: "Classification [[slides](https://docs.google.com/presentation/d/17ret7jhZ_SCJ55jN3pxYJ9uZCnngrsgWqrlhbnj9kyE/edit?usp=share_link)]"
+    due:
+    released:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+
+  - month: "April"
+    day: "07"
+    day-of-week: "Wednesday"
+    topic: "Lab"
+    due:
+    released:
+    pre-class:
+
+  - month: "April"
+    day: "08"
+    day-of-week: "Thursday"
+    topic: "Lab"
+    due: "HW8 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfTO6cY1s3Hs-ZWwxQTTIQFVifuH_c4Mt_kp2hObi1lcNY-XA/viewform?usp=publish-editor) by 10pm"
+    released: "HW9"
+    pre-class:
+
+  - month: "April"
+    day: "12"
+    day-of-week: "Monday"
+    topic: "Neural Networks [[slides](https://docs.google.com/presentation/d/1Vx47JvK_9yE58niOxrvh6bMkR48f0YKe7AGpiaYTcyo/edit?usp=share_link)]"
+    due:
+    released:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+
+  - month: "April"
+    day: "14"
+    day-of-week: "Wednesday"
+    special: "Ruhlman Conference: no classes."
+    topic:
+    due:
+    released:
+    pre-class:
+
+  - month: "April"
+    day: "15"
+    day-of-week: "Thursday"
+    topic: "Lab"
+    due: "HW9 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSctMtoF18KE17YyzyiP0_dmAl374ovbib1m8Gj2hRprrlP9Ew/viewform?usp=publish-editor) by 10pm"
+    released: "HW10"
+    pre-class:
+
+  - month: "April"
+    day: "19"
+    day-of-week: "Monday"
+    special: "Patriots' Day: no classes."
+    topic:
+    due:
+    released:
+    pre-class:
+
+  - month: "April"
+    day: "21"
+    day-of-week: "Wednesday"
+    topic: "Model Selection & Evaluation [[slides](https://docs.google.com/presentation/d/1LGtce4096YA_PhZCKY-SPIInmuiN4av1XMJkaUzy1yY/edit?usp=share_link)]"
+    due:
+    released:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+
+  - month: "April"
     day: "22"
     day-of-week: "Thursday"
     topic: "Lab"
-    released: "HW7"
-    due: "HW6 (A+B) by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLScnmCIxqM922hz3vmB4k8Pbwk_k3XmisCNDFSk9_h5K-wJtEA/viewform?usp=publish-editor) by 10pm"
-
-  - month: "October"
-    day: "26"
-    day-of-week: "Monday"
-    topic: "Regression [[slides](https://docs.google.com/presentation/d/1SWmIccvKGUJq5B-ZtT7LcNvg-4fU7zgp6PUhTAr27gg/edit?usp=share_link)]"
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
-
-  - month: "October"
-    day: "28"
-    day-of-week: "Wednesday"
-    topic: "Lab"
-
-  - month: "October"
-    day: "29"
-    day-of-week: "Thursday"
-    topic: "Lab"    
-    released: "HW8"
-    due: "HW7 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSdAjWxYms_BbFVpcSZWudatyTjLWYhPIK1cuaGb7dgzByPMkw/viewform?usp=publish-editor) by 10pm"
-
-  - month: "November"
-    day: "02"
-    day-of-week: "Monday"
-    topic: "Classification [[slides](https://docs.google.com/presentation/d/17ret7jhZ_SCJ55jN3pxYJ9uZCnngrsgWqrlhbnj9kyE/edit?usp=share_link)]"
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."        
-
-  - month: "November"
-    day: "04"
-    day-of-week: "Wednesday"
-    topic: "Lab"
-    
-  - month: "November"
-    day: "05"
-    day-of-week: "Thursday"
-    topic: "Lab"    
-    released: "HW9"
-    due: "HW8 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfTO6cY1s3Hs-ZWwxQTTIQFVifuH_c4Mt_kp2hObi1lcNY-XA/viewform?usp=publish-editor) by 10pm"
-
-  - month: "November"
-    day: "09"
-    day-of-week: "Monday"
-    topic: "Neural Networks [[slides](https://docs.google.com/presentation/d/1Vx47JvK_9yE58niOxrvh6bMkR48f0YKe7AGpiaYTcyo/edit?usp=share_link)]"    
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."    
-
-  - month: "November"
-    day: "11"
-    day-of-week: "Wednesday"
-    topic: "Lab"
-
-  - month: "November"
-    day: "12"
-    day-of-week: "Thursday"
-    topic: "Lab"    
-    due: "HW9 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSctMtoF18KE17YyzyiP0_dmAl374ovbib1m8Gj2hRprrlP9Ew/viewform?usp=publish-editor) by 10pm"
-    released: "HW10"
-
-  - month: "November"
-    day: "16"
-    day-of-week: "Monday"
-    topic: "Model Selection & Evaluation [[slides](https://docs.google.com/presentation/d/1LGtce4096YA_PhZCKY-SPIInmuiN4av1XMJkaUzy1yY/edit?usp=share_link)]"
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."    
-    
-  - month: "November"
-    day: "18"
-    day-of-week: "Wednesday"
-    topic: "Lab"
-
-  - month: "November"
-    day: "19"
-    day-of-week: "Thursday"
-    topic: "Lab"
-    pre-class:
     due: "HW10 (A+B) by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfcU3vvkDT7hRl3lzEr4na56UFz2zWUUJoRjvmDJbhbl-Sbqw/viewform?usp=publish-editor) by 10pm"
     released: "HW11"
-
-  - month: "November"
-    day: "23"
-    day-of-week: "Monday"
-    topic: "Class Cancelled."
-    due:
-    released:
     pre-class:
 
-  - month: "November"
-    day: "25"
-    day-of-week: "Wednesday"
-    special: "Thanksgiving Break: no classes."
-    topic:
-    due:
-    released:
-    pre-class:
-
-  - month: "November"
+  - month: "April"
     day: "26"
-    day-of-week: "Thursday"
-    special: "Thanksgiving Break: no classes."
-    topic:
-    due:
-    released:
-    pre-class:
-
-  - month: "November"
-    day: "30"
     day-of-week: "Monday"
     topic: "The Ethics of Predictive Models in Sociotechnical Systems [[slides](https://docs.google.com/presentation/d/11kIDf1jBUrAMD1xwlOyFObriPbxTzMvJSJ1vUXSFjig/edit?usp=share_link)]"
-    due: 
+    due:
+    released:
     pre-class: |
       * Complete **all readings** listed in the corresponding chapter.
       * Answer the corresponding questions to prepare for class discussions.
 
-  - month: "December"
-    day: "02"
+  - month: "April"
+    day: "28"
     day-of-week: "Wednesday"
     topic: "The Ethics of Machine Learning: A View from History (Part 1) [[slides](https://docs.google.com/presentation/d/14Cjr83OxHSLiav-eI9DsIi7R1pZ5V0l6j_ZEXwRI5Mg/edit?usp=share_link)]"
+    due:
     released:
     pre-class: |
       * Complete **all readings** listed in the corresponding chapter.
       * Answer the corresponding questions to prepare for class discussions.
 
-  - month: "December"
-    day: "03"
+  - month: "April"
+    day: "29"
     day-of-week: "Thursday"
     topic: "The Ethics of Machine Learning: A View from History (Part 2) [[slides](https://docs.google.com/presentation/d/1Jig99jUkXXvvfEIr1fihabVAhXdoEpc5WrOglQzhSoc/edit?slide=id.p#slide=id.p)]"
-    due: "HW11 (A+B+C) by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSdkzjenfEt2ou8KFrlTrpqHgdH66KyKMXcvOIc9BTpJ3DHyWA/viewform?usp=publish-editor) by 10pm"    
+    due: "HW11 (A+B+C) by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSdkzjenfEt2ou8KFrlTrpqHgdH66KyKMXcvOIc9BTpJ3DHyWA/viewform?usp=publish-editor) by 10pm"
     released:
     pre-class: |
       * Complete **all readings** listed in the corresponding chapter.
       * Answer the corresponding questions to prepare for class discussions.
 
-  - month: "December"
-    day: "07"
+  - month: "May"
+    day: "03"
     day-of-week: "Monday"
     topic: "Special Topics"
+    due:
+    released:
+    pre-class:
 
-  - month: "December"
-    day: "09"
+  - month: "May"
+    day: "05"
     day-of-week: "Wednesday"
     topic: "Final Reflection"
     due:
     released:
     pre-class:
 
-  - month: "December"
-    day: "10"
+  - month: "May"
+    day: "06"
     day-of-week: "Thursday"
     special: "Reading Period Begins."
     topic:
@@ -327,8 +395,8 @@ events:
     pre-class:
     class-meetings-over: true
 
-  - month: "December"
-    day: "14"
+  - month: "May"
+    day: "10"
     day-of-week: "Monday"
     special: "Final Exam Period Begins."
     topic:
@@ -337,8 +405,8 @@ events:
     pre-class:
     class-meetings-over: true
 
-  - month: "December"
-    day: "16"
+  - month: "May"
+    day: "12"
     day-of-week: "Wednesday"
     topic:
     due:
@@ -346,12 +414,15 @@ events:
     pre-class:
     class-meetings-over: true
 
-  - month: "December"
-    day: "17"
+  - month: "May"
+    day: "13"
     day-of-week: "Thursday"
-    pre-class: | 
+    topic:
+    exam: "Final Exam (TBD)"
+    due:
+    released:
+    pre-class: |
       * Review [this list of topics](https://docs.google.com/document/d/1lewDZm4kyhw4ql556WXPdrP_fBXuI8d5j9ONep7GzQI/edit?usp=sharing)
       * Answer [these practice questions](https://drive.google.com/file/d/18BravhOshLixWzpTnX8f6zDlaWt1cwxo/view?usp=sharing)
       * Compare your answer with [these solutions](https://drive.google.com/file/d/1XEiMGPa-_eBVtA2IfVCqsImpEmfuAfua/view?usp=sharing)
     class-meetings-over: true
-    exam: "9-11:30am @ PNE-139"
