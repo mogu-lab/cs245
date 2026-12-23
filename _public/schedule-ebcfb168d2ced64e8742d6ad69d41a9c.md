@@ -88,7 +88,6 @@ We may adapt the course schedule to accommodate your learning!
           <li><span class="day_note">Presidents' Day: no classes. Monday schedule meets on Tuesday, Feb 16.</span></li>
           <li><span class="tag topic_tag">Topic:</span><span>The Ethics of Data [<a href="https://docs.google.com/presentation/d/1z0btRmPqJo_LcLET1Q3F8yuas1U7E3hldJE8TYC6MbY/edit?usp=sharing">slides</a>] (meets Tuesday, Feb 16)</span></li>
           <li><span class="tag preclass_tag">Pre-Class:</span><span><ul>
-<li><strong>Note: Class meets on Tuesday, Feb 16 (Monday schedule).</strong></li>
 <li>Read the "Community Guidelines for Ethics Discussions," under "Goals and Expectations."</li>
 <li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
 <li>Answer the corresponding questions to prepare for class discussions.</li>
