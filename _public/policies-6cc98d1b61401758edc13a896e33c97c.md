@@ -102,6 +102,9 @@ We reserve the right to adjust these grade boundaries when computing your **fina
 Recall that the minimum grade to earn credit under credit/no credit grading is C. The minimum grade to pass and earn credit under normal letter grading is D.
 
 
+**Regrading.** If you feel like we've made a mistake in grading your homework or exam, please let us know! However, we ask that you do this **within 1 week** of having received feedback. Regrade requests will not be considered over a week after.
+
+
 **Extra Credit.** Problems labeled "extra credit" will be factored in at the end of the semester. We do not disclose a priori how these will affect your grade, though you can expect they will be especially helpful for students on the border between two grades.
 
 
