@@ -1,13 +1,18 @@
 # Probabilistic Foundations of ML
 
 ```{admonition} Update
+:class: warning
+This course will not be offered in the 2027-2028 academic year.
+```
+
+```{admonition} Update
 :class: tip
 Looking to learn more about the design of this course? Check out our [recent paper](https://arxiv.org/abs/2510.25049) about it!
 ```
 
 **Instructor:** [Yaniv Yacoby](https://yanivyacoby.github.io/) (he/they)
 
-**Semester:** Spring 2026
+**Semester:** Spring 2027
 
 **Course Number:** CS 245 @ <img alt="Wellesley College" class="only-light" style="display: inline;" height=15 src="img/wc-name-logo-blue.png" /><img alt="Wellesley College" class="only-dark" style="display: inline;" height=15 src="img/wc-name-logo-white.png" />
 
@@ -19,10 +24,10 @@ Looking to learn more about the design of this course? Check out our [recent pap
 
 **Meeting Times:**
 * Mondays 2:20-3:35pm
-* Wednesdays 2:30-3:45pm
+* Wednesdays 3:30-4:45pm
 * Thursdays 2:20-3:35pm
 
-**Location:** SCI L047
+**Location:** SCI N207
 
 **Distributions:** Data Literacy, and Mathematical Modeling and Problem Solving.
 
