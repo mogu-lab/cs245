@@ -1,11 +1,11 @@
 # Probabilistic Foundations of ML
 
-```{admonition} Update
+```{admonition} Note
 :class: warning
 This course will not be offered in the 2027-2028 academic year.
 ```
 
-```{admonition} Update
+```{admonition} Info
 :class: tip
 Looking to learn more about the design of this course? Check out our [recent paper](https://arxiv.org/abs/2510.25049) about it!
 ```
