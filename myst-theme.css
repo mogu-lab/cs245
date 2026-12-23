@@ -728,6 +728,15 @@ article.content .course_calendar td > ul ul {
     padding-left: 1.5em;
 }
 
+/* The theme recolors table rows under the mouse; keep the schedule's own colors */
+article.content .course_calendar td.normalday {
+    background: #fafafa;
+}
+
+article.content .course_calendar td.holiday {
+    background: #bfbfbf;
+}
+
 /* Phones: keep the columns readable; the table scrolls sideways in its own box */
 @media (max-width: 767px) {
     .course_calendar {
