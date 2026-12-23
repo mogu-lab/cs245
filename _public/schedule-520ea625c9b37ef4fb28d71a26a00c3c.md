@@ -35,7 +35,8 @@ We may adapt the course schedule to accommodate your learning!
       </td>
       <td class="normalday"><span class="date_label date_label_day">28</span><span class="date_label date_label_month">January</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Probability (Discrete) [<a href="https://docs.google.com/presentation/d/1-sFZ53bSaIw8MeasMErfK2boRRJ5ymYtqCqNYp1BXn0/edit?usp=sharing">slides</a>]</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
           <li><span class="tag due_tag">Due:</span><span>HW1 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSdVwrRbRx0g38dB9kpVZavt6GK2P0-OTrGci0Vr3L8sYeR-0Q/viewform?usp=dialog">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW2</span></li>
         </ul>
@@ -44,14 +45,13 @@ We may adapt the course schedule to accommodate your learning!
     <tr class="col_headers light_row">
       <td class="normalday new_month"><span class="date_label date_label_day">01</span><span class="date_label date_label_month">February</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Probability (Discrete) [<a href="https://docs.google.com/presentation/d/1-sFZ53bSaIw8MeasMErfK2boRRJ5ymYtqCqNYp1BXn0/edit?usp=sharing">slides</a>]</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Conditional Probability (Discrete) [<a href="https://docs.google.com/presentation/d/1VBx1e5JuMcvcQaoDYUlRUdZk3mzFjAwAiRMigB823v4/edit?usp=sharing">slides</a>]</span></li>
           <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">03</span><span class="date_label date_label_month">February</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Conditional Probability (Discrete) [<a href="https://docs.google.com/presentation/d/1VBx1e5JuMcvcQaoDYUlRUdZk3mzFjAwAiRMigB823v4/edit?usp=sharing">slides</a>]</span></li>
-          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">04</span><span class="date_label date_label_month">February</span>
