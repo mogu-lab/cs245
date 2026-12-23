@@ -22,15 +22,15 @@ events:
   - month: "January"
     day: "28"
     day-of-week: "Thursday"
-    topic: "Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1-sFZ53bSaIw8MeasMErfK2boRRJ5ymYtqCqNYp1BXn0/edit?usp=sharing)]"
+    topic: "Lab"
     due: "HW1 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSdVwrRbRx0g38dB9kpVZavt6GK2P0-OTrGci0Vr3L8sYeR-0Q/viewform?usp=dialog) by 10pm"
     released: "HW2"
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "February"
     day: "01"
     day-of-week: "Monday"
-    topic: "Conditional Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1VBx1e5JuMcvcQaoDYUlRUdZk3mzFjAwAiRMigB823v4/edit?usp=sharing)]"
+    topic: "Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1-sFZ53bSaIw8MeasMErfK2boRRJ5ymYtqCqNYp1BXn0/edit?usp=sharing)]"
     due:
     released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
@@ -38,10 +38,10 @@ events:
   - month: "February"
     day: "03"
     day-of-week: "Wednesday"
-    topic: "Lab"
+    topic: "Conditional Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1VBx1e5JuMcvcQaoDYUlRUdZk3mzFjAwAiRMigB823v4/edit?usp=sharing)]"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "February"
     day: "04"
@@ -90,10 +90,13 @@ events:
   - month: "February"
     day: "17"
     day-of-week: "Wednesday"
-    topic: "Special Topics"
+    topic: "The Ethics of Data [[slides](https://docs.google.com/presentation/d/1z0btRmPqJo_LcLET1Q3F8yuas1U7E3hldJE8TYC6MbY/edit?usp=sharing)]"
     due:
     released:
-    pre-class:
+    pre-class: |
+      * Read the "Community Guidelines for Ethics Discussions," under "Goals and Expectations."
+      * Complete **all readings** listed in the corresponding chapter.
+      * Answer the corresponding questions to prepare for class discussions.
 
   - month: "February"
     day: "18"
@@ -126,21 +129,18 @@ events:
   - month: "February"
     day: "25"
     day-of-week: "Thursday"
-    topic: "The Ethics of Data [[slides](https://docs.google.com/presentation/d/1z0btRmPqJo_LcLET1Q3F8yuas1U7E3hldJE8TYC6MbY/edit?usp=sharing)]"
+    topic: "Maximum Likelihood: Code [[slides](https://docs.google.com/presentation/d/1_YuhMoViySureG068w36mS3DeIQisadTlxRUKHdONN0/edit?usp=sharing)]"
     due: "HW4 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSchGpCvR9mMz1Atm9N9PYkPdnCdTAW7feHPNupcjPvpK0tkgA/viewform?usp=publish-editor) by 10pm"
     released: "HW5"
-    pre-class: |
-      * Read the "Community Guidelines for Ethics Discussions," under "Goals and Expectations."
-      * Complete **all readings** listed in the corresponding chapter.
-      * Answer the corresponding questions to prepare for class discussions.
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
     day: "01"
     day-of-week: "Monday"
-    topic: "Maximum Likelihood: Code [[slides](https://docs.google.com/presentation/d/1_YuhMoViySureG068w36mS3DeIQisadTlxRUKHdONN0/edit?usp=sharing)]"
+    topic: "Lab"
     due:
     released:
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "March"
     day: "03"
@@ -163,10 +163,10 @@ events:
   - month: "March"
     day: "08"
     day-of-week: "Monday"
-    topic: "Lab"
+    topic: "Optimization [[slides](https://docs.google.com/presentation/d/1kP46TPrzoM2itKM5hNKE18Kfl7P6eOsmltHCP2kA1qE/edit?usp=share_link)]"
     due:
     released:
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "March"
     day: "10"
@@ -193,7 +193,7 @@ events:
   - month: "March"
     day: "15"
     day-of-week: "Monday"
-    topic: "Optimization [[slides](https://docs.google.com/presentation/d/1kP46TPrzoM2itKM5hNKE18Kfl7P6eOsmltHCP2kA1qE/edit?usp=share_link)]"
+    topic: "Probability (Continuous) [[slides](https://docs.google.com/presentation/d/1TjmwQhPNnqNWbjYMrYTZe1cNokm8D0IEt8hUsKLTSXg/edit?usp=share_link)]"
     due:
     released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
@@ -201,10 +201,10 @@ events:
   - month: "March"
     day: "17"
     day-of-week: "Wednesday"
-    topic: "Probability (Continuous) [[slides](https://docs.google.com/presentation/d/1TjmwQhPNnqNWbjYMrYTZe1cNokm8D0IEt8hUsKLTSXg/edit?usp=share_link)]"
+    topic: "Lab"
     due:
     released:
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "March"
     day: "18"
@@ -372,10 +372,12 @@ events:
   - month: "May"
     day: "03"
     day-of-week: "Monday"
-    topic: "Special Topics"
+    topic: "Final Exam Review"
     due:
     released:
-    pre-class:
+    pre-class: |
+      * Attempt all of the practice questions.
+      * Bring specific questions!
 
   - month: "May"
     day: "05"
