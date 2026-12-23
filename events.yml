@@ -79,24 +79,24 @@ events:
     day: "15"
     day-of-week: "Monday"
     special: "Presidents' Day: no classes. Monday schedule meets on Tuesday, Feb 16."
-    topic: "Midterm Review (meets Tuesday, Feb 16)"
+    topic: "The Ethics of Data [[slides](https://docs.google.com/presentation/d/1z0btRmPqJo_LcLET1Q3F8yuas1U7E3hldJE8TYC6MbY/edit?usp=sharing)] (meets Tuesday, Feb 16)"
     due:
     released:
     pre-class: |
       * **Note: Class meets on Tuesday, Feb 16 (Monday schedule).**
-      * Attempt all of the practice questions.
-      * Bring specific questions!
+      * Read the "Community Guidelines for Ethics Discussions," under "Goals and Expectations."
+      * Complete **all readings** listed in the corresponding chapter.
+      * Answer the corresponding questions to prepare for class discussions.
 
   - month: "February"
     day: "17"
     day-of-week: "Wednesday"
-    topic: "The Ethics of Data [[slides](https://docs.google.com/presentation/d/1z0btRmPqJo_LcLET1Q3F8yuas1U7E3hldJE8TYC6MbY/edit?usp=sharing)]"
+    topic: "Midterm Review"
     due:
     released:
     pre-class: |
-      * Read the "Community Guidelines for Ethics Discussions," under "Goals and Expectations."
-      * Complete **all readings** listed in the corresponding chapter.
-      * Answer the corresponding questions to prepare for class discussions.
+      * Attempt all of the practice questions.
+      * Bring specific questions!
 
   - month: "February"
     day: "18"
@@ -284,18 +284,18 @@ events:
   - month: "April"
     day: "08"
     day-of-week: "Thursday"
-    topic: "Lab"
+    topic: "Neural Networks [[slides](https://docs.google.com/presentation/d/1Vx47JvK_9yE58niOxrvh6bMkR48f0YKe7AGpiaYTcyo/edit?usp=share_link)]"
     due: "HW8 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSfTO6cY1s3Hs-ZWwxQTTIQFVifuH_c4Mt_kp2hObi1lcNY-XA/viewform?usp=publish-editor) by 10pm"
     released: "HW9"
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "April"
     day: "12"
     day-of-week: "Monday"
-    topic: "Neural Networks [[slides](https://docs.google.com/presentation/d/1Vx47JvK_9yE58niOxrvh6bMkR48f0YKe7AGpiaYTcyo/edit?usp=share_link)]"
+    topic: "Lab"
     due:
     released:
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "April"
     day: "14"
@@ -309,10 +309,10 @@ events:
   - month: "April"
     day: "15"
     day-of-week: "Thursday"
-    topic: "Lab"
+    topic: "Model Selection & Evaluation [[slides](https://docs.google.com/presentation/d/1LGtce4096YA_PhZCKY-SPIInmuiN4av1XMJkaUzy1yY/edit?usp=share_link)]"
     due: "HW9 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSctMtoF18KE17YyzyiP0_dmAl374ovbib1m8Gj2hRprrlP9Ew/viewform?usp=publish-editor) by 10pm"
     released: "HW10"
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "April"
     day: "19"
@@ -326,10 +326,10 @@ events:
   - month: "April"
     day: "21"
     day-of-week: "Wednesday"
-    topic: "Model Selection & Evaluation [[slides](https://docs.google.com/presentation/d/1LGtce4096YA_PhZCKY-SPIInmuiN4av1XMJkaUzy1yY/edit?usp=share_link)]"
+    topic: "Lab"
     due:
     released:
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "April"
     day: "22"
