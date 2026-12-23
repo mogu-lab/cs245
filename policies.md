@@ -8,6 +8,8 @@
 ## Late Policy
 
 
+**Deadlines.** The assignment due dates are listed in the course schedule.
+
 **Late Passes.** We offer every student **3 x 24-hour late passes**.
 * Each late pass may be applied to delay one assignment deadline by 24 hours within the semester.
 * Up to three available passes may be applied to any single assignment deadline. No work is accepted past the beginning of reading period, regardless of available late passes.
