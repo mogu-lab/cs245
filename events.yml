@@ -22,15 +22,15 @@ events:
   - month: "January"
     day: "28"
     day-of-week: "Thursday"
-    topic: "Lab"
+    topic: "Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1-sFZ53bSaIw8MeasMErfK2boRRJ5ymYtqCqNYp1BXn0/edit?usp=sharing)]"
     due: "HW1 by 9pm on Gradescope, and [this reflection](https://docs.google.com/forms/d/e/1FAIpQLSdVwrRbRx0g38dB9kpVZavt6GK2P0-OTrGci0Vr3L8sYeR-0Q/viewform?usp=dialog) by 10pm"
     released: "HW2"
-    pre-class:
+    pre-class: "Read corresponding chapter; prepare questions to ask in class."
 
   - month: "February"
     day: "01"
     day-of-week: "Monday"
-    topic: "Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1-sFZ53bSaIw8MeasMErfK2boRRJ5ymYtqCqNYp1BXn0/edit?usp=sharing)]"
+    topic: "Conditional Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1VBx1e5JuMcvcQaoDYUlRUdZk3mzFjAwAiRMigB823v4/edit?usp=sharing)]"
     due:
     released:
     pre-class: "Read corresponding chapter; prepare questions to ask in class."
@@ -38,10 +38,10 @@ events:
   - month: "February"
     day: "03"
     day-of-week: "Wednesday"
-    topic: "Conditional Probability (Discrete) [[slides](https://docs.google.com/presentation/d/1VBx1e5JuMcvcQaoDYUlRUdZk3mzFjAwAiRMigB823v4/edit?usp=sharing)]"
+    topic: "Lab"
     due:
     released:
-    pre-class: "Read corresponding chapter; prepare questions to ask in class."
+    pre-class:
 
   - month: "February"
     day: "04"
