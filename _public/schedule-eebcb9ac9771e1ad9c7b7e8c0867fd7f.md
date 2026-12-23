@@ -86,21 +86,21 @@ We may adapt the course schedule to accommodate your learning!
       <td class="holiday"><span class="date_label date_label_day">15</span><span class="date_label date_label_month">February</span>
         <ul class="day_agenda">
           <li><span class="day_note">Presidents' Day: no classes. Monday schedule meets on Tuesday, Feb 16.</span></li>
-          <li><span class="tag topic_tag">Topic:</span><span>Midterm Review (meets Tuesday, Feb 16)</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>The Ethics of Data [<a href="https://docs.google.com/presentation/d/1z0btRmPqJo_LcLET1Q3F8yuas1U7E3hldJE8TYC6MbY/edit?usp=sharing">slides</a>] (meets Tuesday, Feb 16)</span></li>
           <li><span class="tag preclass_tag">Pre-Class:</span><span><ul>
 <li><strong>Note: Class meets on Tuesday, Feb 16 (Monday schedule).</strong></li>
-<li>Attempt all of the practice questions.</li>
-<li>Bring specific questions!</li>
+<li>Read the "Community Guidelines for Ethics Discussions," under "Goals and Expectations."</li>
+<li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
+<li>Answer the corresponding questions to prepare for class discussions.</li>
 </ul></span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">17</span><span class="date_label date_label_month">February</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>The Ethics of Data [<a href="https://docs.google.com/presentation/d/1z0btRmPqJo_LcLET1Q3F8yuas1U7E3hldJE8TYC6MbY/edit?usp=sharing">slides</a>]</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Midterm Review</span></li>
           <li><span class="tag preclass_tag">Pre-Class:</span><span><ul>
-<li>Read the "Community Guidelines for Ethics Discussions," under "Goals and Expectations."</li>
-<li>Complete <strong>all readings</strong> listed in the corresponding chapter.</li>
-<li>Answer the corresponding questions to prepare for class discussions.</li>
+<li>Attempt all of the practice questions.</li>
+<li>Bring specific questions!</li>
 </ul></span></li>
         </ul>
       </td>
@@ -257,7 +257,8 @@ We may adapt the course schedule to accommodate your learning!
       </td>
       <td class="normalday"><span class="date_label date_label_day">08</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Neural Networks [<a href="https://docs.google.com/presentation/d/1Vx47JvK_9yE58niOxrvh6bMkR48f0YKe7AGpiaYTcyo/edit?usp=share_link">slides</a>]</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
           <li><span class="tag due_tag">Due:</span><span>HW8 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSfTO6cY1s3Hs-ZWwxQTTIQFVifuH_c4Mt_kp2hObi1lcNY-XA/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW9</span></li>
         </ul>
@@ -266,8 +267,7 @@ We may adapt the course schedule to accommodate your learning!
     <tr class="col_headers light_row">
       <td class="normalday"><span class="date_label date_label_day">12</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Neural Networks [<a href="https://docs.google.com/presentation/d/1Vx47JvK_9yE58niOxrvh6bMkR48f0YKe7AGpiaYTcyo/edit?usp=share_link">slides</a>]</span></li>
-          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
         </ul>
       </td>
       <td class="holiday"><span class="date_label date_label_day">14</span><span class="date_label date_label_month">April</span>
@@ -277,7 +277,8 @@ We may adapt the course schedule to accommodate your learning!
       </td>
       <td class="normalday"><span class="date_label date_label_day">15</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Model Selection &amp; Evaluation [<a href="https://docs.google.com/presentation/d/1LGtce4096YA_PhZCKY-SPIInmuiN4av1XMJkaUzy1yY/edit?usp=share_link">slides</a>]</span></li>
+          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
           <li><span class="tag due_tag">Due:</span><span>HW9 by 9pm on Gradescope, and <a href="https://docs.google.com/forms/d/e/1FAIpQLSctMtoF18KE17YyzyiP0_dmAl374ovbib1m8Gj2hRprrlP9Ew/viewform?usp=publish-editor">this reflection</a> by 10pm</span></li>
           <li><span class="tag released_tag">Released:</span><span>HW10</span></li>
         </ul>
@@ -291,8 +292,7 @@ We may adapt the course schedule to accommodate your learning!
       </td>
       <td class="normalday"><span class="date_label date_label_day">21</span><span class="date_label date_label_month">April</span>
         <ul class="day_agenda">
-          <li><span class="tag topic_tag">Topic:</span><span>Model Selection &amp; Evaluation [<a href="https://docs.google.com/presentation/d/1LGtce4096YA_PhZCKY-SPIInmuiN4av1XMJkaUzy1yY/edit?usp=share_link">slides</a>]</span></li>
-          <li><span class="tag preclass_tag">Pre-Class:</span><span>Read corresponding chapter; prepare questions to ask in class.</span></li>
+          <li><span class="tag topic_tag">Topic:</span><span>Lab</span></li>
         </ul>
       </td>
       <td class="normalday"><span class="date_label date_label_day">22</span><span class="date_label date_label_month">April</span>
