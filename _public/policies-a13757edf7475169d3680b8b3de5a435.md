@@ -19,6 +19,8 @@
 
 **Missing Class.** If you know you will need to miss class due to illness or family emergency, let the course instructor know. Together, we can figure out how to proceed. 
 
+**Final Exams.** Final exams are scheduled by the registrar's office, not by the instructor. Students must be present for them in-person. If you anticipate having trouble with this, please reach out to the instructor in advance.
+
 
 
 ## Honor Code and Collaboration/Resource Policies
