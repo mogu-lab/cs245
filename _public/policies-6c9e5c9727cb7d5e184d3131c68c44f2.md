@@ -39,7 +39,7 @@ In the meantime, we ask you to follow the guidelines below:
   * You can test your knowledge of the material.
   * Use it as an aid to understanding concepts from class.
 
-  > Note, however, that for these use cases, you **may not paste in course material and homework.** This is because the course materials were created by the instructor and are a violation of their copyright.
+  > Note, however, that for these use cases, you **may not paste in course material and homework.** This is because the course materials were created by the instructor and doing so is a violation of their copyright.
 
 * To make sure the use of Generative AI does not compromise your learning experience, you are **not allowed** to use it to:
   * Generate code of any kind.

@@ -102,7 +102,7 @@ Keep the textbook open beside Deepnote in split screen while you work on assignm
 
 Don't just read the simple examples in the textbook, mess with them! Try changing the numbers, the assumptions, the distributions, the parameters, and see what breaks. Yaniv is big on intuition and tinkering with things to gain said intuition!
 
-This course spends a lot of time on directed graphical models (DGMs) precisely because they're a language for making your assumptions explicit. Every distribution you pick, every dependency you draw an arrow for, is *not* a fact handed down from the math gods. You'll very quickly learn about inference bias.
+This course spends a lot of time on directed graphical models (DGMs) precisely because they're a language for making your assumptions explicit. Every distribution you pick, every dependency you draw an arrow for, is *not* a fact handed down from the math gods. You'll very quickly learn about inductive bias.
 
 For derivations, I recommend the following:
 
@@ -208,7 +208,7 @@ This is worth naming explicitly: this class is set up so that the math and the e
 
 ## Working With Others & Managing Your Time
 
-Talking through problems with classmates is one of the best ways to learn this material --- probability and DGMs especially tend to click once you've argued about them with someone else for ten minutes. We have both collaboration and individual problems, and Yaniv often switches up seating, so you'll get to know most of the class!
+Talking through problems with classmates is one of the best ways to learn this material --- probability and DGMs especially tend to click once you've argued about them with someone else for ten minutes. We have both collaborative and individual problems, and Yaniv often switches up seating, so you'll get to know most of the class!
 
 A good rule of thumb regardless of the specific assignment's policy: you should be able to close your collaborator's notebook and rewrite your own answer from scratch. If you can't, you've probably copied more than you've understood --- and that's fine, it might take a few passes to actually click. (I've revisited some topics more than five times and still don't fully get them. It is what it is, and I have no doubt I'll be revisiting them many times more.)
 
@@ -226,7 +226,7 @@ If you take one thing from this guide, let it be this: everyone who's made it th
 
 Truthfully, the fact that so much of this field is built on subjective, debatable choices isn't a bug you have to work around --- it's exactly why your perspective, wherever you're coming from, is useful here. The methods aren't fixed and finished; they're things you're being trained to question, rebuild, and eventually improve on. And I believe that's a much better goal than just getting through the semester in one piece.
 
-*P.S. --- In case anyone is wondering, the word DGM (as an anagram or spelled out) appears a total of 8 times in this around-8-page guide.*
+*P.S. --- In case anyone is wondering, the word DGM (as an acronym or spelled out) appears a total of 8 times in this around-8-page guide.*
 
 *P.P.S. --- Yaniv is trying to get me to make memes, so I hope you enjoyed them. This is my first time! If you didn't enjoy them, don't tell me --- I'm a very not creative person and I tried my best, okay?*
 
