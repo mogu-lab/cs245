@@ -664,11 +664,15 @@ article.content div:has(> iframe[src*="calendar.google.com"]) {
 
 /* Course Calendar */
 
+/* Keep phones from enlarging the text of the schedule, which is wider than the screen */
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
 .course_calendar {
     width: 100%;
     /* counteract top-level ul clearing trick */
-
-    font-size: 1rem;
     border-collapse: separate;    
 }
 
@@ -797,6 +801,13 @@ article.content div:has(> iframe[src*="calendar.google.com"]) {
 .course_calendar .date_label_day,
 .course_calendar .tag {
     margin-right: 0.35em;
+}
+
+/* Same size as the sidebar: the schedule is dense, so it looks large at the page's size.
+   (This overrides the size that the rule for all tables sets on each cell.) */
+article.content table.course_calendar,
+article.content table.course_calendar :is(th, td) {
+    font-size: 0.9rem;
 }
 
 article.content .course_calendar :is(p, li) {
