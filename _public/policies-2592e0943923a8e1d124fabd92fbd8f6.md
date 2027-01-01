@@ -10,11 +10,15 @@
 
 **Deadlines.** The assignment due dates are listed in the course schedule.
 
+**Submissions.** Homework is submitted as a link to your DeepNote notebook. **If the teaching staff cannot access your DeepNote link, your homework will not be graded.** Before submitting, please double check that your link works by opening it in an incognito/private browser window, or in a different browser where you are not logged into DeepNote.
+
 **Late Passes.** We offer every student **3 x 24-hour late passes**.
 * Each late pass may be applied to delay one assignment deadline by 24 hours within the semester.
-* Up to three available passes may be applied to any single assignment deadline. No work is accepted past the beginning of reading period, regardless of available late passes.
+* At most three late passes may be applied to any single assignment deadline.
 * Late passes are not transferable, reusable, or divisible.
-* After your late pass budget is exhausted, each additional 24-hour delay in assignment submission is assessed a late penalty that subtracts 10% of the maximum assignment grade from your awarded grade on that assignment. **And if your homework is more than 3 days late, it will not be graded.** This is to help the TAs grading your work return the assignments to everyone in a timely manner.
+* After your late pass budget is exhausted, each additional 24-hour delay in assignment submission is assessed a late penalty that subtracts 10% of the maximum assignment grade from your awarded grade on that assignment.
+* **If your homework is more than 3 days late, it will not be graded.** This policy protects our TAs: they are students too, with very busy schedules of their own, and they pre-commit to specific grading times before the semester starts. It also helps them return graded assignments to everyone in a timely manner.
+* No work is accepted past the beginning of reading period, regardless of available late passes.
 * Finally, to use a late day, you must fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSfzAyHw0msdRuxeFmUGHJ4blL8bP6MfyEPXI8Ok5ZHG8JuRFg/viewform?usp=publish-editor) **before the assignment deadline**.
 
 **Extenuating Circumstances.** In cases of extenuating circumstances, please reach out to your instructor *and* [class dean](https://www1.wellesley.edu/advising/classdeans) so we can, together, work out alternative arrangements.
